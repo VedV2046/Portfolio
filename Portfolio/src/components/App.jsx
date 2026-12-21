@@ -36,14 +36,14 @@ function App() {
         {   label: 'Expense Tracker',
             title: 'Smart Expense Tracker',
             subtitle: 'Personal Finance Management Platform',
-            description: 'Developed a full-stack web application for tracking income, expenses, and financial activity with interactive analytics and AI-driven spending insights. The platform enables users to securely manage transactions, visualize financial trends, and monitor savings through responsive dashboards and real-time data updates.',
-            impactDescription: 'Built a scalable finance management system with secure authentication, dynamic data visualization, database design and user-centric dashboard development helping users securely manage transactions an visualize financial trends.',
+            description: 'A full-stack expense tracker for logging income and expenses, comparing spending month over month, and getting AI-generated summaries of your habits. Built with React, Express and PostgreSQL, with JWT authentication, deployed on Vercel, Render and Neon.',
+            impactDescription: 'Designed and shipped an end-to-end app: secure authentication, a REST API, a relational database and a responsive dashboard. Spending math runs in SQL while Gemini only narrates the results, so summaries stay accurate and the API key stays server-side.',
             url: 'https://fintrack-20.vercel.app/',
             githubURL: 'https://github.com/VedV2046/Smart-Expense-Tracker',
             tools: ['react','html', 'css', 'js', 'nodejs', 'express', 'postgresql'],
             challenges: [
                 'Complex state management across multi-category transactions',
-                'Real-time data visualization and interactive financial charts',
+                'Persistent "Remember Me" login using JWT expiry, with session restore that survives Render cold starts',
                 'Secure user authentication and database query optimization',
                 'Building a responsive UI that works across different screen sizes without a component library'
             ]
