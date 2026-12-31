@@ -66,6 +66,21 @@ function App() {
             ]
         },
         {
+            label: 'CodeSentry',
+            title: 'CodeSentry',
+            subtitle: 'AI-Powered GitHub Repository Security Scanner',
+            description: "A full-stack web application that scans GitHub repositories for security vulnerabilities. It runs Semgrep static analysis on the code, then uses Gemini AI to explain each finding in plain language and suggest how to fix it. Scan results are saved to PostgreSQL and shown in a clean results dashboard.",
+            impactDescription: "Makes security review accessible to developers who aren't security experts. It combines rule-based scanning with AI explanations so raw Semgrep output becomes clear, actionable guidance. Built with a Node/Express backend, a PostgreSQL database for scan history, and a React frontend.",
+            url: 'https://code-sentry-project.vercel.app',
+            githubURL: 'https://github.com/VedV2046/CodeSentry-Project',
+            tools: ['react', 'js', 'nodejs', 'express', 'postgresql'],
+            challenges: [
+                'Integrating Semgrep scans into a Node/Express backend and parsing its output',
+                'Prompting Gemini to turn raw findings into clear explanations and fixes',
+                'Designing a results UI that stays readable with large numbers of findings'
+            ]
+        },
+        {
             label: 'Pokédex',
             title: 'Pokédex',
             subtitle: 'Pokémon Explorer App',
